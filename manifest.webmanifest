@@ -1,0 +1,21 @@
+{
+  "name": "每日学习 · AI Agent 备考",
+  "short_name": "每日学习",
+  "description": "手机端每日学习闭环：今日学习、复习、测验、笔记、统计，离线可用。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0f172a",
+  "background_color": "#ffffff",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "今日任务", "short_name": "今日", "url": "./#/today", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "间隔复习", "short_name": "复习", "url": "./#/review", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "categories": ["education", "productivity"]
+}
